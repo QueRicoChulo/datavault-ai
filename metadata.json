@@ -1,0 +1,5 @@
+{
+  "name": "DataVault AI Ingester",
+  "description": "Securely ingest OpenAI data exports, search through your history, and chat with your own data using Gemini. Features local processing and search export.",
+  "requestFramePermissions": []
+}
